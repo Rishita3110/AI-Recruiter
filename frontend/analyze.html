@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resume Analysis</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo-area">
+
+        <h2>AI Recruiter</h2>
+
+    </div>
+
+</header>
+
+<section class="hero">
+
+    <h1>Candidate Analysis</h1>
+
+    <button class="btn" onclick="analyzeResume()">
+        Analyze Resume
+    </button>
+
+</section>
+
+<section class="features">
+
+    <div class="card">
+
+        <h3>Name</h3>
+        <p id="name">-</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Email</h3>
+        <p id="email">-</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Phone</h3>
+        <p id="phone">-</p>
+
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="card">
+
+        <h3>Skills</h3>
+
+        <ul id="skills"></ul>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Education</h3>
+
+        <ul id="education"></ul>
+
+    </div>
+
+</section>
+
+<script src="js/api.js"></script>
+<script src="js/analyze.js"></script>
+
+</body>
+
+</html>
